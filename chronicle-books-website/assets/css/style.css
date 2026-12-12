@@ -1,0 +1,175 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fffdf8;
+    color: #29251f;
+    font-family: Arial, sans-serif;
+}
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    border-bottom: 1px solid #e8e1d8;
+    background: white;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    color: #28231f;
+    text-decoration: none;
+}
+
+.logo span {
+    display: block;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #29251f;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #a65d45;
+}
+
+.container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 30px 25px;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: #eee6d9;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #8d4d38;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fill, minmax(190px, 1fr));
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #eee7df;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.product-card img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    font-family: Georgia, serif;
+}
+
+.product-card a {
+    color: #92533c;
+    text-decoration: none;
+}
+
+.category {
+    color: #92725e;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.details {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+    padding: 35px 0;
+}
+
+.detail-icon {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+}
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.screenshot-grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.site-footer {
+    background: #29251f;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.site-footer a {
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .details {
+        flex-direction: column;
+        text-align: center;
+    }
+}
