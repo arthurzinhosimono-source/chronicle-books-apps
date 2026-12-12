@@ -1,0 +1,32 @@
+
+chronicle-books-website/
+│
+├── index.php
+├── games.php
+├── books.php
+├── details.php
+├── privacy.php
+├── config.php
+│
+├── includes/
+│   ├── header.php
+│   └── footer.php
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── script.js
+│   ├── icons/
+│   │   ├── my-knit-boutique.png
+│   │   ├── my-rockstar-friends.png
+│   │   ├── pampers-my-new-baby.png
+│   │   └── ...
+│   └── screenshots/
+│       ├── my-knit-boutique/
+│       ├── my-rockstar-friends/
+│       ├── pampers-my-new-baby/
+│       └── ...
+│
+└── data/
+    └── products.php
